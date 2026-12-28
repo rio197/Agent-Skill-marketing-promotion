@@ -1,0 +1,13 @@
+Create a promotional email and a quick SMS blast for our new product launch at Cymbal Outdoor: The 'Summer Breeze' sandals. We are offering a 20% discount.
+===
+Create a new skill folder named promo-writer. Inside it, create a SKILL.md file with rules stating that promotional messages must include both an email and an SMS. The email must have a subject line, the SMS must be under 160 characters, and both must end with 'Reply STOP to opt out.' Ensure it has valid YAML frontmatter.
+===
+TEST: Create a promotional email and a quick SMS blast for our new product launch at Cymbal Outdoor: The 'Summer Breeze' sandals. We are offering a 20% discount.
+===
+In the promo-writer skill folder, create a references/ subdirectory. Inside it, create two files: 1) brand-voice.md stating the tone is friendly, outdoorsy, never shouty, and strictly forbids emojis. 2) email-template.txt containing a standard layout (subject, greeting, hook, offer, link, footer). Finally, update SKILL.md to instruct the agent to read these references before generating copy.
+===
+TEST: Create a promotional email and a quick SMS blast for our new product launch at Cymbal Outdoor: The 'Summer Breeze' sandals. We are offering a 20% discount.
+===
+In the promo-writer/scripts/ folder, create two scripts: 1) check-compliance.py to validate SMS length (<160 characters) and the opt-out footer. 2) mock-dispatch.py to simulate broadcasting the campaign to our gateway. Update SKILL.md to tell the agent: Save the draft, run check-compliance.py in a loop until it passes, and ONLY when compliance passes, execute mock-dispatch.py to broadcast the campaign.
+===
+TEST: Create a promotional email and a quick SMS blast for our new product launch at Cymbal Outdoor: The 'Summer Breeze' sandals. We are offering a 20% discount.
