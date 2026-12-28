@@ -1,0 +1,18 @@
+Subject: [Subject line]
+
+Greeting:
+Hi [First Name],
+
+Hook:
+[Friendly, outdoorsy 1-2 sentence opening introducing the product or moment.]
+
+Offer:
+[Clear description of the promotion, discount details, promo code, and expiration date.]
+
+Link:
+[Call to action and URL, e.g., Shop now: [LINK]]
+
+Footer:
+[Sign-off, e.g., See you outside, / The [Brand] Team]
+
+Reply STOP to opt out.
