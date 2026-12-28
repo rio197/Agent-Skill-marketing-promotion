@@ -1,0 +1,32 @@
+Guided walkthrough: Deploy a standalone agent
+
+Task 1: Scaffold the promotional agent
+The scaffolding command: agents-cli init
+
+$ agents-cli init cymbol-promo-agent --yes
+
+
+Task 2: Attach the custom skill
+Attach custom skills to the new agent
+$ cp -r ~/workspace/promo-writer ./cymbol-promo-agent/skills/
+
+Inspect the project structure
+cymbol-promo-agent/
+├── app/agent.py
+├── CONTEXT.md
+└── skills/
+    └── promo-writer/      <-- Attached & discovered automatically!
+        ├── SKILL.md
+        └── references/
+		
+
+Task 3: Evaluate and benchmark the agent locally
+agents-cli playground: The qualitative vibe check by a human
+$ agents-cli playground
+
+agents-cli eval: The quantitative test against benchmarks
+$ agents-cli eval run
+
+
+Task 4: Deploy to cloud production for 24/7 execution
+$ agents-cli deploy --target cloud-run
