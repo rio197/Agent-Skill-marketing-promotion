@@ -1,0 +1,22 @@
+Save (publish snapshot to Skill Registry)
+Upload your local skill folder as a locked revision to the company catalog.
+
+$ agents-cli skill publish ./promo-writer --project=cymbal-retail-prod
+
+
+Share (grant access permissions)
+Give your teammates or production cloud agents IAM permissions to discover the skill.
+
+$ agents-cli skill grant promo-writer --role=roles/skills.user --member=group:marketing-team@cymbal.com
+
+
+Access (mount into your workspace)
+Pull a published skill revision from the registry into your active project.
+
+$ agents-cli skill pull projects/cymbal-retail-prod/locations/us-central1/skills/promo-writer/revisions/v1
+
+
+Use (run the skill)
+Execute a prompt with the mounted skill loaded into your agent's runtime memory.
+
+$ agents-cli run --skill=promo-writer "Draft an alpine tent promo email"
